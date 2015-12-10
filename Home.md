@@ -1,1 +1,1 @@
-Welcome to the Financial Advisor Service wiki!
+Welcome to the Lazy Portfolio Tracker wiki!
